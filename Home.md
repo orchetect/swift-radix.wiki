@@ -1,3 +1,7 @@
+![SwiftRadix](General/swiftradix-banner.png)
+
+# SwiftRadix Wiki
+
 ## Documentation
 
 Documentation is a work-in-progress and more will be added in future as time allows.
